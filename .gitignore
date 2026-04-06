@@ -20,10 +20,9 @@ _autosave-*
 *-save.kicad_pcb
 fp-info-cache
 ~*.lck
-<<<<<<< HEAD
+
 .history/*
-=======
->>>>>>> 949286144b281f5da709ab3f251044bc8183b2b5
+
 \#auto_saved_files#
 
 # Netlist files (exported from Eeschema)
@@ -36,19 +35,15 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
-<<<<<<< HEAD
 *.zip
-=======
->>>>>>> 949286144b281f5da709ab3f251044bc8183b2b5
+
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
 
 # Local project settings
 *.kicad_prl
-<<<<<<< HEAD
 
 *.html
 *.txt
-=======
->>>>>>> 949286144b281f5da709ab3f251044bc8183b2b5
+
